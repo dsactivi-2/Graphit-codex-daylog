@@ -23,4 +23,11 @@ Details: Abschnitt „Offene Entscheidungen und nächste Schritte“ im Dokument
 
 ## Hinweis
 
-Keine Rohdaten im Repo: Skysight-Zusammenfassungen und Soniox-Seitentexte bleiben lokal.
+Soniox-Seitentexte bleiben lokal. Von den Skysight-Zusammenfassungen liegt nur eine Beispieldatei in `examples/`.
+
+## Weitere Dateien
+
+| Pfad | Inhalt |
+| --- | --- |
+| `examples/2026-12-16T00-00-00-YOuY-6h-memory-summary.md` | Beispiel einer Codex-Skysight-6-Stunden-Zusammenfassung (Importformat) |
+| `voice-wiki-pr10/` | `AGENTS.md`, `CLAUDE.md`, `tools/check.py` aus dem Branch `docs/agent-instructions-graph` von `dsactivi-2/voice-wiki` (PR #10, geschlossen, nicht gemergt). Kopie zur Referenz; die eigentliche Heimat ist das voice-wiki-Repo. |
