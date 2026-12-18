@@ -12,6 +12,7 @@ Stand: 2026-12-18. Konzeptphase, noch kein Code.
 | `docs/Codex-Memory-Graph - Use Case Empfehlung Umsetzung.docx` | dasselbe als Word-Datei |
 | `docs/Codex-Memory-Graph - Use Case Empfehlung Umsetzung.md` | dasselbe als Markdown (Zeichnung nur als Platzhalter) |
 | `docs/Graphiti - Installieren Einrichten Skills.md` / `.docx` | Auszug: Stufenplan, Einbau, Organisation, Import, Agent-Zugriff und Skills, Hygiene |
+| `docs/Erfahrungsgedaechtnis fuer Agents - Bewertung Abgleich Wahrheit.pdf` / `.docx` / `.md` | Konzept: Agents lernen aus gemessenen Ergebnissen (Bau, Telefonie, Verkauf, Support); Datenmodell, Bewertung, Entscheidungsmodell des Kurators, Skill |
 
 ## Nächste Schritte
 
